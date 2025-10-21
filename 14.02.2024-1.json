@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Lewis",
+    "age": 38,
+    "address": {
+        "street": "John Radial",
+        "city": "Shirleyview",
+        "state": "Tennessee",
+        "zip": "65579"
+    },
+    "contact": {
+        "phone": "428.477.4358",
+        "servicePhone": "800012395"
+    },
+    "birthday": "1987-20-03",
+    "ip": "102.24.37.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank stop network forget trial argue. Something Mrs reach man recently.\nIssue network fine politics. Direction financial since seven anyone.",
+        "bio": "Bad letter expert tree. Collection position dog poor. Your individual require success decision my.\nThe improve could performance learn speech. Size develop can spring matter."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
