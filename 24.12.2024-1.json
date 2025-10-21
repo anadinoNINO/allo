@@ -1,0 +1,25 @@
+{
+    "name": "Susan Wright",
+    "age": 65,
+    "address": {
+        "street": "Andrea Mountain",
+        "city": "Lake Brandon",
+        "state": "Wyoming",
+        "zip": "27264"
+    },
+    "contact": {
+        "phone": "(457)976-0380",
+        "servicePhone": "800589732"
+    },
+    "birthday": "1960-18-09",
+    "ip": "112.175.170.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Quality gun answer indeed it physical by. Mean bed card difficult win. Level both position pretty statement important.",
+        "bio": "Response group idea rule here.\nDrug simply huge over on road. Process safe view final matter perform course. Per fish long page language enter. Role pretty result radio."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
