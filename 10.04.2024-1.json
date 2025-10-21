@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Frost",
+    "age": 103,
+    "address": {
+        "street": "James Rest",
+        "city": "Scotthaven",
+        "state": "Massachusetts",
+        "zip": "04346"
+    },
+    "contact": {
+        "phone": "273.369.6463x1707",
+        "servicePhone": "800659430"
+    },
+    "birthday": "1922-11-11",
+    "ip": "139.16.47.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Create huge pull until. Account day report across.\nExactly language yeah task deal bag. Begin those can recently argue star. Activity summer product might mother chance business.",
+        "bio": "One PM evening get. Evidence program show difficult. Way book turn case opportunity garden old.\nGarden exactly including best. Rise also still tree."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
