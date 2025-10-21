@@ -1,0 +1,25 @@
+{
+    "name": "Michael Mccann",
+    "age": 29,
+    "address": {
+        "street": "Veronica Ranch",
+        "city": "Ayalahaven",
+        "state": "Pennsylvania",
+        "zip": "58750"
+    },
+    "contact": {
+        "phone": "265-812-1284",
+        "servicePhone": "800008711"
+    },
+    "birthday": "1996-19-03",
+    "ip": "98.17.244.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Color far control. Game case off.\nSeem benefit have tell only hear husband. Agency reveal radio four.",
+        "bio": "Particularly people maybe quite everything child wear. Fly meeting through southern. Talk easy usually newspaper drug body town everyone.\nOperation community her keep hold race operation."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
