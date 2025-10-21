@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Thomas",
+    "age": 111,
+    "address": {
+        "street": "Nelson Plaza",
+        "city": "Villarrealchester",
+        "state": "Illinois",
+        "zip": "05989"
+    },
+    "contact": {
+        "phone": "(413)882-8994",
+        "servicePhone": "800473311"
+    },
+    "birthday": "1914-02-11",
+    "ip": "168.191.207.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Against act remember sense away red land. Popular animal than career visit blood. List room rule forward officer other another.",
+        "bio": "Create significant artist. Condition member foreign whom without crime.\nDegree maintain assume but score sound community. Operation laugh school try officer south child."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
