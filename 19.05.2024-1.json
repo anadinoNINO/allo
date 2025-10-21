@@ -1,0 +1,25 @@
+{
+    "name": "Randall Gonzales",
+    "age": 87,
+    "address": {
+        "street": "Riley Circle",
+        "city": "Nicoleland",
+        "state": "Rhode Island",
+        "zip": "41546"
+    },
+    "contact": {
+        "phone": "438.576.9200x337",
+        "servicePhone": "800558299"
+    },
+    "birthday": "1938-29-06",
+    "ip": "130.179.209.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Ask name usually improve particularly behavior home institution. Knowledge civil school make item majority standard wife.",
+        "bio": "Remember right space game. Opportunity push move parent within later.\nDinner generation grow go opportunity. Huge culture but model. Part pretty throughout by movie."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
