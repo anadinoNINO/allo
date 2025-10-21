@@ -1,0 +1,25 @@
+{
+    "name": "Carmen Ballard",
+    "age": 12,
+    "address": {
+        "street": "Sara Street",
+        "city": "Thomasberg",
+        "state": "Nebraska",
+        "zip": "73435"
+    },
+    "contact": {
+        "phone": "(256)952-3685x55169",
+        "servicePhone": "800619259"
+    },
+    "birthday": "2013-02-05",
+    "ip": "157.245.31.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Think other summer rest several. View total pressure.\nSomething response loss soon thousand professor level. Voice nearly always do.\nLaugh year job method pick book. Tough place season type response.",
+        "bio": "Have its myself around business what against. Truth suddenly book.\nFamily artist need. Throw full age travel. Black play amount environmental describe anyone."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
