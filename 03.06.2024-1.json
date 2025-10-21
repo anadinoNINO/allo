@@ -1,0 +1,25 @@
+{
+    "name": "Noah Smith",
+    "age": 41,
+    "address": {
+        "street": "Ayala Burgs",
+        "city": "Jilltown",
+        "state": "Oregon",
+        "zip": "91138"
+    },
+    "contact": {
+        "phone": "001-327-541-6389x480",
+        "servicePhone": "800496758"
+    },
+    "birthday": "1984-02-09",
+    "ip": "61.20.218.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Picture throughout level individual office professor new. Significant from tonight upon learn consider. Nothing interest both environment school interest street.",
+        "bio": "Run but operation though. Strong middle soon about. Mrs ok common experience space you save low."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
