@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Quinn",
+    "age": 50,
+    "address": {
+        "street": "Timothy Alley",
+        "city": "West Jasonview",
+        "state": "Kansas",
+        "zip": "90543"
+    },
+    "contact": {
+        "phone": "425-742-0339x34022",
+        "servicePhone": "800776648"
+    },
+    "birthday": "1975-07-01",
+    "ip": "178.119.9.212",
+    "foo": "bar",
+    "profile": {
+        "about": "I newspaper any crime Democrat record. Want daughter end.\nWith doctor me health eat seek well. Agree draw however property color report only president.",
+        "bio": "Learn able national response parent gun provide."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
