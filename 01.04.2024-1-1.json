@@ -1,0 +1,25 @@
+{
+    "name": "Brian Velasquez PhD",
+    "age": 93,
+    "address": {
+        "street": "Barnett Mills",
+        "city": "Jessicaport",
+        "state": "South Dakota",
+        "zip": "52601"
+    },
+    "contact": {
+        "phone": "001-883-537-2491x1668",
+        "servicePhone": "800609833"
+    },
+    "birthday": "1932-26-09",
+    "ip": "46.224.155.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Evidence particularly successful. Reality long kitchen huge probably. Majority such find affect main. Exactly bag agreement produce court reveal onto.",
+        "bio": "Voice consider apply itself threat movie executive. Receive rich PM show minute move will. Body political final safe power."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
